@@ -5,3 +5,4 @@ Useful link:
 * https://github.com/kubernetes/community/blob/master/contributors/design-proposals/admission_control_resource_quota.md
 * https://kubernetes.io/docs/admin/admission-controllers/
 * https://kubernetes.io/docs/user-guide/compute-resources/
+* https://github.com/kubernetes/kubernetes/issues/27605
