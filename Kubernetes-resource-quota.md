@@ -1,0 +1,5 @@
+Useful link:
+
+https://kubernetes.io/docs/admin/resourcequota/
+https://kubernetes.io/docs/admin/resourcequota/walkthrough/
+https://github.com/kubernetes/community/blob/master/contributors/design-proposals/admission_control_resource_quota.md
