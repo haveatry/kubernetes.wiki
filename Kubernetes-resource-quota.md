@@ -10,3 +10,4 @@ Useful link:
 * https://github.com/kubernetes/community/blob/master/contributors/design-proposals/node-allocatable.md
 * https://github.com/kubernetes/community/blob/master/contributors/design-proposals/kubelet-eviction.md#enforce-node-allocatable
 * http://blog.kubernetes.io/2016/11/visualize-kubelet-performance-with-node-dashboard.html
+* https://github.com/kubernetes/community/blob/master/contributors/design-proposals/initial-resources.md
