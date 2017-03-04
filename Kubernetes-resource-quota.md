@@ -6,3 +6,4 @@ Useful link:
 * https://kubernetes.io/docs/admin/admission-controllers/
 * https://kubernetes.io/docs/user-guide/compute-resources/
 * https://github.com/kubernetes/kubernetes/issues/27605
+* http://kubernetes.github.io/docs/admin/resourcequota/
