@@ -7,3 +7,4 @@ Useful link:
 * https://kubernetes.io/docs/user-guide/compute-resources/
 * https://github.com/kubernetes/kubernetes/issues/27605
 * http://kubernetes.github.io/docs/admin/resourcequota/
+* https://github.com/kubernetes/community/blob/master/contributors/design-proposals/node-allocatable.md
