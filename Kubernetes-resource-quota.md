@@ -8,3 +8,4 @@ Useful link:
 * https://github.com/kubernetes/kubernetes/issues/27605
 * http://kubernetes.github.io/docs/admin/resourcequota/
 * https://github.com/kubernetes/community/blob/master/contributors/design-proposals/node-allocatable.md
+* https://github.com/kubernetes/community/blob/master/contributors/design-proposals/kubelet-eviction.md#enforce-node-allocatable
